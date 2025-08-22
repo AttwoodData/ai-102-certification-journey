@@ -1,0 +1,237 @@
+# Azure Credentials and Secrets
+config/azure-config.json
+.env
+.env.local
+.env.production
+*.key
+*.pem
+*.p12
+*.pfx
+secrets.json
+appsettings.json
+local.settings.json
+
+# Azure Function Core Tools
+bin
+obj
+
+# Azure CLI
+.azure/
+
+# Python Virtual Environment
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.Python
+
+# Python Cache and Build
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+*.ipynb
+
+# IDEs and Editors
+.vscode/settings.json
+.vscode/launch.json
+.idea/
+*.swp
+*.swo
+*~
+.vs/
+
+# Operating System
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs and Temporary Files
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+temp/
+tmp/
+*.tmp
+*.temp
+
+# Azure Storage
+*.vhd
+
+# Machine Learning Models (large files)
+*.pkl
+*.joblib
+*.h5
+*.onnx
+models/trained/
+checkpoints/
+
+# Data Files (potentially large or sensitive)
+data/raw/
+data/processed/
+*.csv
+*.xlsx
+*.parquet
+datasets/
+
+# Azure Container Registry
+.docker/
+
+# Node.js (if using)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Test Coverage
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache
+.pytest_cache/
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+
+# Documentation builds
+docs/_build/
+site/
+
+# Personal notes and drafts
+notes/personal/
+drafts/
+TODO.md
+NOTES.md
+
+# Azure DevOps
+.vsts-ci.yml
+
+# Terraform (if used for infrastructure)
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+
+# Kubernetes secrets
+*.yaml.secret
+kustomization.yaml
+
+# Certificate files
+*.crt
+*.cert
+*.ca-bundle
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Archive files
+*.zip
+*.tar.gz
+*.rar
+
+# IDE specific files
+*.sublime-project
+*.sublime-workspace
+
+# Python specific
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+.pytype/
+
+# FastAPI
+.pytest_cache/
+
+# Flask
+instance/
+.webassets-cache
+
+# Scrapy
+.scrapy
+
+# Sphinx documentation
+docs/_build/
+
+# PyBuilder
+target/
+
+# Celery
+celerybeat-schedule
+celerybeat.pid
+
+# SageMath parsed files
+*.sage.py
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mkdocs documentation
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# Azure Machine Learning
+.azureml/
+azureml-logs/
+outputs/
+logs/
+
+# VS Code specific settings that shouldn't be shared
+.vscode/settings.json
+.vscode/tasks.json
+.vscode/launch.json
+.vscode/extensions.json
+
+# JetBrains specific
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Azure specific temporary files
+azds.yaml
+charts/
+Dockerfile
+.dockerignore
