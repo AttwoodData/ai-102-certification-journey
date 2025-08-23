@@ -1,0 +1,56 @@
+{
+  "subscription_id": "YOUR_AZURE_SUBSCRIPTION_ID",
+  "resource_group": "ai-102-learning-rg",
+  "location": "eastus",
+  "services": {
+    "multi_service": {
+      "name": "ai102-multi-service",
+      "endpoint": "https://ai102-multi-service.cognitiveservices.azure.com/",
+      "key": "YOUR_COGNITIVE_SERVICES_KEY_HERE"
+    },
+    "computer_vision": {
+      "name": "ai102-computer-vision",
+      "endpoint": "https://ai102-computer-vision.cognitiveservices.azure.com/",
+      "key": "YOUR_COMPUTER_VISION_KEY_HERE"
+    },
+    "text_analytics": {
+      "name": "ai102-text-analytics", 
+      "endpoint": "https://ai102-text-analytics.cognitiveservices.azure.com/",
+      "key": "YOUR_TEXT_ANALYTICS_KEY_HERE"
+    },
+    "form_recognizer": {
+      "name": "ai102-form-recognizer",
+      "endpoint": "https://ai102-form-recognizer.cognitiveservices.azure.com/",
+      "key": "YOUR_FORM_RECOGNIZER_KEY_HERE"
+    },
+    "search_service": {
+      "name": "ai102-search",
+      "endpoint": "https://ai102-search.search.windows.net",
+      "admin_key": "YOUR_SEARCH_ADMIN_KEY_HERE",
+      "query_key": "YOUR_SEARCH_QUERY_KEY_HERE"
+    },
+    "openai": {
+      "name": "ai102-openai",
+      "endpoint": "https://ai102-openai.openai.azure.com/",
+      "key": "YOUR_AZURE_OPENAI_KEY_HERE",
+      "api_version": "2024-02-15-preview"
+    }
+  },
+  "storage": {
+    "account_name": "ai102storage",
+    "connection_string": "DefaultEndpointsProtocol=https;AccountName=ai102storage;AccountKey=YOUR_STORAGE_KEY;EndpointSuffix=core.windows.net"
+  },
+  "key_vault": {
+    "name": "ai102-keyvault",
+    "url": "https://ai102-keyvault.vault.azure.net/"
+  },
+  "cost_management": {
+    "budget_limit": 200,
+    "alert_threshold": 0.8,
+    "auto_cleanup": true
+  },
+  "logging": {
+    "level": "INFO",
+    "log_file": "azure_ai_lab.log"
+  }
+}
